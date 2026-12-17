@@ -1,14 +1,14 @@
 const applications = [
   {
-    id: 1,                          // assigned by the database, not typed by you
+    id: 1,
     companyName: "Google",
-    track: "Software",              // Software, Data/AI, Consulting or Other
+    track: "Software",
     role: "Graduate Software Engineer",
-    link: "https://example.com/job", // optional
-    dateApplied: "2026-12-16",      // optional while the status is Saved
-    status: "Applied",              // Saved, Applied, Interview, Offer, Rejected, No Reply or Withdrawn
-    followUpDate: "2026-12-23",     // optional
-    notes: ""                       // optional
+    link: "https://example.com/job",
+    dateApplied: "2026-12-16",
+    status: "Applied",
+    followUpDate: "2026-12-23",
+    notes: ""
   },
   {
     id: 2,
@@ -27,7 +27,6 @@ const applications = [
     track: "Software",
     role: "Graduate Software Engineer",
     link: "https://example.com/job",
-   
     status: "Saved",
     followUpDate: "",
     notes: ""
