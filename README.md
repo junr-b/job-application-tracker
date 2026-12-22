@@ -1,7 +1,7 @@
 # Job Application Tracker
 A web app for keeping every job application in one place: the company, role, status and follow-up date, so nothing gets lost across spreadsheets, emails and job boards. Built as a personal tool for a graduate job search in software and data/AI roles.
 
-**Status:** work in progress. I'm building it step by step, and the sections below describe the planned scope.
+**Status:** work in progress. I'm building it step by step, and the sections below describe the planned scope. Adding an application now works but nothing is saved yet (refreshing the page clears the list), since the web app still doesn't have a backend.
 
 ## Features (MVP)
 - Add an application, including saving a role before applying
